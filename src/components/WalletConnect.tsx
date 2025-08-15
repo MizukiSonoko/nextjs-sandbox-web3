@@ -45,7 +45,7 @@ export function WalletConnect() {
   return (
     <div className="space-y-4">
       <p className="text-gray-600 dark:text-gray-400">
-        利用可能なウォレットから選択してください：
+        利用可能なウォレットから選択してください:
       </p>
       <div className="flex flex-col gap-2">
         {connectors.map((connector) => (
