@@ -8,7 +8,7 @@ export function WalletConnect() {
   const { connect, connectors, isPending, error } = useConnect()
   const { disconnect } = useDisconnect()
   const { data: ensName } = useEnsName({ address })
-  const { data: ensAvatar } = useEnsAvatar({ name: ensName })
+  const { data: ensAvatar } = useEnsAvatar({ name: ensName ?? "" })
 
   if (isConnected) {
     return (
